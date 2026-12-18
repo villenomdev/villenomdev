@@ -136,18 +136,6 @@ $ ./hit-and-run --mobile --mods
 </div>
 
 ```console
-allyson@villenom:~$ cat interesoj.log
-```
-
-```text
-[dev]     programdisvolvado · aŭtomatigo · inversa inĝenierado
-[legado]  e-libroj · KOReader · sciencfikcio · fantazio
-[lingvoj] portugala · angla · hispana · itala · Esperanto
-[menso]   jungia psikologio · religioj · teologio · historio
-[kulturo] animeo · mangao · Elric de Melniboné
-```
-
-```console
 allyson@villenom:~$ ./kontakto --github
 ```
 

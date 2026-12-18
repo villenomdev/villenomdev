@@ -136,18 +136,6 @@ $ ./hit-and-run --mobile --mods
 </div>
 
 ```console
-allyson@villenom:~$ cat interesses.log
-```
-
-```text
-[dev]      desenvolvimento de software · automação · engenharia reversa
-[leitura]  ebooks · KOReader · ficção científica · fantasia
-[idiomas]  português · inglês · espanhol · italiano · esperanto
-[mente]    psicologia junguiana · religiões · teologia · história
-[cultura]  animes · mangás · Elric de Melniboné
-```
-
-```console
 allyson@villenom:~$ ./contato --github
 ```
 

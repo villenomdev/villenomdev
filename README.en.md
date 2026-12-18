@@ -108,6 +108,17 @@ PS> Search-InBrowser "cyberpunk terminal"
 [OK] browser triggered from the terminal
 ```
 
+### 🍩 [Simpsons Hit & Run — Mods Support](https://github.com/villenomdev/Simpsons-Hit-and-Run-Mods-support-)
+
+> `C · Fork · Mobile port · Mods`
+
+A C fork of the **Simpsons Hit & Run** mobile port with **mod support**, to run and modify the game away from the PC.
+
+```console
+$ ./hit-and-run --mobile --mods
+[OK] port loaded · mods active
+```
+
 <details>
 <summary><strong>📁 Dead archive — first experiments</strong></summary>
 
@@ -115,7 +126,6 @@ PS> Search-InBrowser "cyberpunk terminal"
 
 - **[Biblioteca_LandingPage](https://github.com/villenomdev/Biblioteca_LandingPage)** — a simple, customisable HTML/CSS landing page, from the start of the account in 2021.
 - **[api_atividade](https://github.com/villenomdev/api_atividade)** — Python API exercises.
-- **[Simpsons-Hit-and-Run-Mods-support-](https://github.com/villenomdev/Simpsons-Hit-and-Run-Mods-support-)** — a C fork of the Simpsons Hit & Run mobile port with mod support.
 
 </details>
 

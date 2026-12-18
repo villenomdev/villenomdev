@@ -50,7 +50,33 @@ allyson@villenom:~$ neofetch
 
 </div>
 
----
+```text
+╔════════════════════════════════════════════════════════════╗
+║ ▓▒░ HOLOGRAMO // RECIFE.SYS                                ║
+╠════════════════════════════════════════════════════════════╣
+║    ✦          ░▒▓▓▓▒░                         .            ║
+║         *   ▒▓██▓▒░▓██▒        ▄  █▓  ▄▄   █  ▄█▄   ▓█     ║
+║            ▓██▓▒░▓████▓      █▓ █▓▓ █▓█  █▓ █▓▓█  █▓█      ║
+║   .       ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓█▄ █▓ █▓▓█▄ █▓█      ║
+║   ~~~~~~~▓██▓▒░▓████▓▒░██▓~~~~~~~█▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█   ║
+║           ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█       ║
+║            ▓██▓▒░▓████▓      ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀      ║
+║         *   ▒▓██▓▒░▓██▒                                    ║
+║    .          ░▒▓▓▓▒░        ▓▒░ NEON://RECIFE ░▒▓         ║
+╚════════════════════════════════════════════════════════════╝
+```
+
+<div align="center"><sub>▓▒░ signa hologramo projekciita el la terminalo — planedo, orbita ringo kaj neona urbosilueto ░▒▓</sub></div>
+
+<div align="center">
+
+<img src="assets/divider.svg" alt="▓▒░ NEON://LINK ░▒▓" width="100%"/>
+
+</div>
+
+```text
+▓▒░ ELSTARAJ PROJEKTOJ ░▒▓
+```
 
 ```console
 allyson@villenom:~$ ls -la ~/elstaraj-projektoj
@@ -122,7 +148,11 @@ PS> Search-InBrowser "cyberpunk terminal"
 
 </details>
 
----
+<div align="center">
+
+<img src="assets/divider.svg" alt="▓▒░ NEON://LINK ░▒▓" width="100%"/>
+
+</div>
 
 ```console
 allyson@villenom:~$ cat interesoj.log

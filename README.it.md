@@ -50,7 +50,33 @@ allyson@villenom:~$ neofetch
 
 </div>
 
----
+```text
+╔════════════════════════════════════════════════════════════╗
+║ ▓▒░ OLOGRAMMA // RECIFE.SYS                                ║
+╠════════════════════════════════════════════════════════════╣
+║    ✦          ░▒▓▓▓▒░                         .            ║
+║         *   ▒▓██▓▒░▓██▒        ▄  █▓  ▄▄   █  ▄█▄   ▓█     ║
+║            ▓██▓▒░▓████▓      █▓ █▓▓ █▓█  █▓ █▓▓█  █▓█      ║
+║   .       ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓█▄ █▓ █▓▓█▄ █▓█      ║
+║   ~~~~~~~▓██▓▒░▓████▓▒░██▓~~~~~~~█▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█   ║
+║           ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█       ║
+║            ▓██▓▒░▓████▓      ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀      ║
+║         *   ▒▓██▓▒░▓██▒                                    ║
+║    .          ░▒▓▓▓▒░        ▓▒░ NEON://RECIFE ░▒▓         ║
+╚════════════════════════════════════════════════════════════╝
+```
+
+<div align="center"><sub>▓▒░ ologramma di caratteri proiettato dal terminale — pianeta, anello orbitale e skyline neon ░▒▓</sub></div>
+
+<div align="center">
+
+<img src="assets/divider.svg" alt="▓▒░ NEON://LINK ░▒▓" width="100%"/>
+
+</div>
+
+```text
+▓▒░ PROGETTI IN EVIDENZA ░▒▓
+```
 
 ```console
 allyson@villenom:~$ ls -la ~/progetti-in-evidenza
@@ -122,7 +148,11 @@ PS> Search-InBrowser "cyberpunk terminal"
 
 </details>
 
----
+<div align="center">
+
+<img src="assets/divider.svg" alt="▓▒░ NEON://LINK ░▒▓" width="100%"/>
+
+</div>
 
 ```console
 allyson@villenom:~$ cat interessi.log

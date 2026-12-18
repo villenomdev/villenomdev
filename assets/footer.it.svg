@@ -1,11 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Fine della trasmissione">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Fine della trasmissione">
   <defs>
     <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#7c4dff"/><stop offset="1" stop-color="#ff2a6d"/>
     </linearGradient>
-    <style>.mono{font-family:'Courier New',Consolas,monospace}.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}</style>
+    <style>
+      .mono{font-family:'Courier New',Consolas,monospace}
+      .cursor{animation:blink 1s steps(1) infinite}
+      .wave{stroke-dasharray:14 8;animation:dash 1.6s linear infinite}
+      .flicker{animation:flicker 4.1s steps(1) infinite}
+      @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+      @keyframes dash{to{stroke-dashoffset:-44}}
+      @keyframes flicker{0%,93%,97%,100%{opacity:1}94%,96%{opacity:.4}}
+    </style>
   </defs>
-  <rect width="1200" height="110" fill="#05010d"/>
-  <path d="M40 38 H330 L370 18 L420 58 L465 28 H735 L775 52 L820 22 L865 38 H1160" fill="none" stroke="url(#neon)" stroke-width="3"/>
-  <text x="600" y="88" text-anchor="middle" class="mono" font-size="20" letter-spacing="3" fill="#a7b0ff">FINE DELLA TRASMISSIONE <tspan fill="#ff2a6d">//</tspan> VILLENOM_DEV <tspan class="cursor" fill="#f9f002">█</tspan></text>
+  <rect width="1200" height="130" fill="#05010d"/>
+  <g fill="#0d0221">
+    <path d="M0 130 V86 h40 v-18 h28 v18 h34 V74 h24 v12 h38 V80 h30 v6 h36 V70 h26 v16 h40 V78 h28 v8 h36 V72 h24 v14 h42 V82 h30 v4 h36 V76 h26 v10 h38 V68 h22 v18 h44 V80 h28 v6 h36 V74 h24 v12 h40 V84 h30 v2 h36 V78 h26 v8 h38 V70 h22 v16 h44 V82 h28 v4 h40 V130 Z"/>
+  </g>
+  <g fill="#f9f002" opacity=".8">
+    <rect x="54" y="80" width="4" height="5"/><rect x="150" y="86" width="4" height="5"/><rect x="252" y="78" width="4" height="5"/>
+    <rect x="356" y="84" width="4" height="5"/><rect x="458" y="80" width="4" height="5"/><rect x="560" y="86" width="4" height="5"/>
+    <rect x="662" y="78" width="4" height="5"/><rect x="764" y="84" width="4" height="5"/><rect x="866" y="80" width="4" height="5"/>
+    <rect x="968" y="86" width="4" height="5"/><rect x="1070" y="78" width="4" height="5"/>
+  </g>
+  <path class="wave" d="M40 42 H320 L362 20 L414 64 L460 30 H730 L772 56 L818 24 L864 42 H1160" fill="none" stroke="url(#neon)" stroke-width="3"/>
+  <g class="flicker">
+    <text x="598" y="104" text-anchor="middle" class="mono" font-size="20" letter-spacing="3" fill="#00f0ff" opacity=".55">FINE DELLA TRASMISSIONE // VILLENOM_DEV</text>
+    <text x="602" y="104" text-anchor="middle" class="mono" font-size="20" letter-spacing="3" fill="#ff2a6d" opacity=".55">FINE DELLA TRASMISSIONE // VILLENOM_DEV</text>
+    <text x="600" y="104" text-anchor="middle" class="mono" font-size="20" letter-spacing="3" fill="#e8e8ff">FINE DELLA TRASMISSIONE <tspan fill="#ff2a6d">//</tspan> VILLENOM_DEV <tspan class="cursor" fill="#f9f002">█</tspan></text>
+  </g>
 </svg>

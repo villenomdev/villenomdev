@@ -52,11 +52,11 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
+<img src="assets/hands-hologram.svg" alt="animita signa hologramo de du manoj movantaj la fingrojn, kun AI skribita sur la manplatoj" width="720"/>
+
 <img src="assets/earth-hologram.svg" alt="animita signa hologramo de la planedo Tero turniĝanta — ◎ markas Recife" width="720"/>
 
 </div>
-
-<div align="center"><sub>▓▒░ animita signa hologramo de la planedo Tero turniĝanta — ◎ markas Recife ░▒▓</sub></div>
 
 <div align="center">
 

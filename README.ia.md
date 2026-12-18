@@ -52,11 +52,11 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
+<img src="assets/hands-hologram.svg" alt="hologramma animate in characteres de duo manos movente le digitos, con AI scribite super le palmas" width="720"/>
+
 <img src="assets/earth-hologram.svg" alt="hologramma animate in characteres del planeta Terra rotante — ◎ marca Recife" width="720"/>
 
 </div>
-
-<div align="center"><sub>▓▒░ hologramma animate in characteres del planeta Terra rotante — ◎ marca Recife ░▒▓</sub></div>
 
 <div align="center">
 

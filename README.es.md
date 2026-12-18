@@ -52,11 +52,11 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
+<img src="assets/hands-hologram.svg" alt="holograma animado en caracteres de dos manos moviendo los dedos, con AI escrito en las palmas" width="720"/>
+
 <img src="assets/earth-hologram.svg" alt="holograma animado en caracteres del planeta Tierra girando — ◎ marca Recife" width="720"/>
 
 </div>
-
-<div align="center"><sub>▓▒░ holograma animado en caracteres del planeta Tierra girando — ◎ marca Recife ░▒▓</sub></div>
 
 <div align="center">
 

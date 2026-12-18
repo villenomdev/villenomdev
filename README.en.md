@@ -52,11 +52,11 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
+<img src="assets/hands-hologram.svg" alt="animated character hologram of two hands moving their fingers, with AI written on the palms" width="720"/>
+
 <img src="assets/earth-hologram.svg" alt="animated character hologram of planet Earth rotating — ◎ marks Recife" width="720"/>
 
 </div>
-
-<div align="center"><sub>▓▒░ animated character hologram of planet Earth rotating — ◎ marks Recife ░▒▓</sub></div>
 
 <div align="center">
 

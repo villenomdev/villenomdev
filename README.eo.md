@@ -50,23 +50,13 @@ allyson@villenom:~$ neofetch
 
 </div>
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║ ▓▒░ HOLOGRAMO // RECIFE.SYS                                ║
-╠════════════════════════════════════════════════════════════╣
-║    ✦          ░▒▓▓▓▒░                         .            ║
-║         *   ▒▓██▓▒░▓██▒        ▄  █▓  ▄▄   █  ▄█▄   ▓█     ║
-║            ▓██▓▒░▓████▓      █▓ █▓▓ █▓█  █▓ █▓▓█  █▓█      ║
-║   .       ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓█▄ █▓ █▓▓█▄ █▓█      ║
-║   ~~~~~~~▓██▓▒░▓████▓▒░██▓~~~~~~~█▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█   ║
-║           ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█       ║
-║            ▓██▓▒░▓████▓      ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀      ║
-║         *   ▒▓██▓▒░▓██▒                                    ║
-║    .          ░▒▓▓▓▒░        ▓▒░ NEON://RECIFE ░▒▓         ║
-╚════════════════════════════════════════════════════════════╝
-```
+<div align="center">
 
-<div align="center"><sub>▓▒░ signa hologramo projekciita el la terminalo — planedo, orbita ringo kaj neona urbosilueto ░▒▓</sub></div>
+<img src="assets/earth-hologram.svg" alt="animita signa hologramo de la planedo Tero turniĝanta — ◎ markas Recife" width="720"/>
+
+</div>
+
+<div align="center"><sub>▓▒░ animita signa hologramo de la planedo Tero turniĝanta — ◎ markas Recife ░▒▓</sub></div>
 
 <div align="center">
 

@@ -50,23 +50,13 @@ allyson@villenom:~$ neofetch
 
 </div>
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║ ▓▒░ OLOGRAMMA // RECIFE.SYS                                ║
-╠════════════════════════════════════════════════════════════╣
-║    ✦          ░▒▓▓▓▒░                         .            ║
-║         *   ▒▓██▓▒░▓██▒        ▄  █▓  ▄▄   █  ▄█▄   ▓█     ║
-║            ▓██▓▒░▓████▓      █▓ █▓▓ █▓█  █▓ █▓▓█  █▓█      ║
-║   .       ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓█▄ █▓ █▓▓█▄ █▓█      ║
-║   ~~~~~~~▓██▓▒░▓████▓▒░██▓~~~~~~~█▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█   ║
-║           ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█       ║
-║            ▓██▓▒░▓████▓      ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀      ║
-║         *   ▒▓██▓▒░▓██▒                                    ║
-║    .          ░▒▓▓▓▒░        ▓▒░ NEON://RECIFE ░▒▓         ║
-╚════════════════════════════════════════════════════════════╝
-```
+<div align="center">
 
-<div align="center"><sub>▓▒░ ologramma di caratteri proiettato dal terminale — pianeta, anello orbitale e skyline neon ░▒▓</sub></div>
+<img src="assets/earth-hologram.svg" alt="ologramma animato di caratteri del pianeta Terra in rotazione — ◎ indica Recife" width="720"/>
+
+</div>
+
+<div align="center"><sub>▓▒░ ologramma animato di caratteri del pianeta Terra in rotazione — ◎ indica Recife ░▒▓</sub></div>
 
 <div align="center">
 

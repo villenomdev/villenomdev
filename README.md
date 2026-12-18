@@ -50,23 +50,13 @@ allyson@villenom:~$ neofetch
 
 </div>
 
-```text
-╔════════════════════════════════════════════════════════════╗
-║ ▓▒░ HOLOGRAMA // RECIFE.SYS                                ║
-╠════════════════════════════════════════════════════════════╣
-║    ✦          ░▒▓▓▓▒░                         .            ║
-║         *   ▒▓██▓▒░▓██▒        ▄  █▓  ▄▄   █  ▄█▄   ▓█     ║
-║            ▓██▓▒░▓████▓      █▓ █▓▓ █▓█  █▓ █▓▓█  █▓█      ║
-║   .       ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓█▄ █▓ █▓▓█▄ █▓█      ║
-║   ~~~~~~~▓██▓▒░▓████▓▒░██▓~~~~~~~█▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█   ║
-║           ░██▓▒░▓██▓▒░██░    █▓ █▓▓ █▓▓█ █▓ █▓▓█ █▓█       ║
-║            ▓██▓▒░▓████▓      ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀      ║
-║         *   ▒▓██▓▒░▓██▒                                    ║
-║    .          ░▒▓▓▓▒░        ▓▒░ NEON://RECIFE ░▒▓         ║
-╚════════════════════════════════════════════════════════════╝
-```
+<div align="center">
 
-<div align="center"><sub>▓▒░ holograma de caracteres projetado do terminal — planeta, anel orbital e skyline neon ░▒▓</sub></div>
+<img src="assets/earth-hologram.svg" alt="holograma animado em caracteres do planeta Terra girando — ◎ marca Recife" width="720"/>
+
+</div>
+
+<div align="center"><sub>▓▒░ holograma animado em caracteres do planeta Terra girando — ◎ marca Recife ░▒▓</sub></div>
 
 <div align="center">
 

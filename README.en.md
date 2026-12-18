@@ -2,7 +2,7 @@
 
 [Português](README.md) · **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Esperanto](README.eo.md) · [Interlingua](README.ia.md)
 
-<img src="assets/header-v3.en.svg" alt="Villenom Dev — cyberpunk terminal portfolio" width="100%"/>
+<img src="assets/header-v4.en.svg" alt="Villenom Dev — cyberpunk terminal portfolio" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-villenomdev-05010d?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/villenomdev)
 ![Recife](https://img.shields.io/badge/Recife-Pernambuco-05010d?style=for-the-badge&logo=googlemaps&logoColor=ff2a6d)

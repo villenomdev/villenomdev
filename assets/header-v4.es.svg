@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Villenom Dev — terminal cyberpunk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#03000a"/>
+      <stop offset=".5" stop-color="#0d0221"/>
+      <stop offset="1" stop-color="#1a0533"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset=".55" stop-color="#7c4dff"/>
+      <stop offset="1" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00f0ff" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-opacity=".07"/>
+    </pattern>
+    <pattern id="scanlines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" fill="#000000" opacity=".35"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono{font-family:'Courier New',Consolas,monospace}
+      .title{font-family:'Courier New',Consolas,monospace;font-size:126px;font-weight:700;letter-spacing:3px}
+      .sub{font-family:'Courier New',Consolas,monospace;font-size:29px;letter-spacing:2px}
+      .small{font-family:'Courier New',Consolas,monospace;font-size:21px}
+      .tiny{font-family:'Courier New',Consolas,monospace;font-size:14px}
+      .holo{font-family:'Courier New',Consolas,monospace;font-size:16px;letter-spacing:1px}
+      .cursor{animation:blink 1s steps(1) infinite}
+      .scan{animation:scan 4.5s linear infinite}
+      .pulse{animation:pulse 2.2s ease-in-out infinite}
+      .flicker{animation:flicker 3.7s steps(1) infinite}
+      .glitchA{animation:glitchA 2.9s steps(1) infinite}
+      .glitchB{animation:glitchB 2.9s steps(1) infinite}
+      .rain{animation:rain 7s linear infinite}
+      .rain2{animation:rain 10s linear infinite}
+      .spin{transform-origin:955px 205px;animation:spin 14s linear infinite}
+      .spinRev{transform-origin:955px 205px;animation:spinRev 22s linear infinite}
+      .float{animation:float 4s ease-in-out infinite}
+      .eq{transform-origin:bottom;animation:eq 1.1s ease-in-out infinite alternate}
+      @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+      @keyframes scan{from{transform:translateY(-100px)}to{transform:translateY(650px)}}
+      @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
+      @keyframes flicker{0%,92%,96%,100%{opacity:1}93%,95%{opacity:.35}}
+      @keyframes glitchA{0%,88%,100%{transform:translate(0,0);opacity:.5}89%{transform:translate(-5px,2px);opacity:.9}91%{transform:translate(3px,-2px);opacity:.9}93%{transform:translate(0,0);opacity:.5}}
+      @keyframes glitchB{0%,88%,100%{transform:translate(0,0);opacity:.5}89%{transform:translate(5px,-2px);opacity:.9}91%{transform:translate(-3px,2px);opacity:.9}93%{transform:translate(0,0);opacity:.5}}
+      @keyframes rain{from{transform:translateY(-160px)}to{transform:translateY(600px)}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes spinRev{to{transform:rotate(-360deg)}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+      @keyframes eq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <rect width="1200" height="600" fill="url(#grid)"/>
+  <circle cx="1060" cy="60" r="170" fill="#ff2a6d" opacity=".10"/>
+  <circle cx="90" cy="520" r="210" fill="#00f0ff" opacity=".09"/>
+
+  <!-- data rain -->
+  <g class="mono" font-size="15" fill="#00f0ff" opacity=".35">
+    <text class="rain" x="26" y="0">ﾊﾐﾋｰｳｼﾅﾓﾆｻﾜﾂｵﾘｱﾎﾃﾏｹﾒｴｶｷﾑﾕﾗｾﾈｽﾀﾇﾍ</text>
+    <text class="rain2" x="1158" y="-60" fill="#ff2a6d">ﾍﾇﾀｽﾈｾﾗﾕﾑｷｶｴﾒｹﾏﾃﾎｱﾘｵﾂﾜｻﾆﾓﾅｼｳｰﾋﾐﾊ</text>
+  </g>
+
+  <g transform="translate(0,180)">
+  <!-- horizon grid -->
+  <g stroke="#ff2a6d" stroke-opacity=".32">
+    <path d="M0 420 L430 322 M180 420 L510 322 M390 420 L575 322 M600 420 L640 322 M810 420 L705 322 M1020 420 L770 322 M1200 420 L850 322"/>
+    <path d="M0 392 H1200 M0 366 H1200 M0 346 H1200"/>
+  </g>
+
+  <!-- skyline silhouette -->
+  <g fill="#070214">
+    <path d="M0 420 V352 h34 v-26 h26 v26 h30 V330 h22 v-18 h8 v18 h26 v22 h36 V338 h28 v14 h34 V322 h24 v30 h40 V344 h30 v8 h36 V334 h26 v18 h38 V326 h22 v26 h42 V340 h28 v12 h36 V330 h24 v22 h40 V346 h30 v6 h34 V336 h26 v16 h38 V324 h22 v28 h42 V342 h28 v10 h36 V332 h24 v20 h40 V348 h30 v4 h36 V338 h26 v14 h38 V328 h22 v24 h44 V344 h28 v8 h40 V420 Z"/>
+  </g>
+  <g fill="#f9f002" opacity=".75">
+    <rect x="48" y="338" width="4" height="5"/><rect x="112" y="344" width="4" height="5"/><rect x="196" y="352" width="4" height="5"/>
+    <rect x="286" y="338" width="4" height="5"/><rect x="372" y="350" width="4" height="5"/><rect x="462" y="342" width="4" height="5"/>
+    <rect x="548" y="354" width="4" height="5"/><rect x="640" y="340" width="4" height="5"/><rect x="726" y="352" width="4" height="5"/>
+    <rect x="812" y="344" width="4" height="5"/><rect x="902" y="356" width="4" height="5"/><rect x="988" y="342" width="4" height="5"/>
+    <rect x="1076" y="350" width="4" height="5"/><rect x="1150" y="340" width="4" height="5"/>
+  </g>
+  <g fill="#00f0ff" opacity=".8">
+    <rect x="76" y="360" width="4" height="5"/><rect x="238" y="344" width="4" height="5"/><rect x="420" y="358" width="4" height="5"/>
+    <rect x="596" y="350" width="4" height="5"/><rect x="770" y="360" width="4" height="5"/><rect x="946" y="348" width="4" height="5"/>
+    <rect x="1118" y="358" width="4" height="5"/>
+  </g>
+
+  </g>
+
+  <rect class="scan" x="0" y="0" width="1200" height="56" fill="#00f0ff" opacity=".05"/>
+
+  <!-- terminal window -->
+  <rect x="56" y="40" width="1088" height="466" rx="14" fill="#02040a" fill-opacity=".80" stroke="url(#neon)" stroke-width="2.5" filter="url(#glow)"/>
+  <path d="M56 54 a14 14 0 0 1 14-14 h1060 a14 14 0 0 1 14 14 v34 H56 Z" fill="#0a0f24" fill-opacity=".95"/>
+  <circle cx="92" cy="64" r="8" fill="#ff2a6d"/>
+  <circle cx="119" cy="64" r="8" fill="#f9f002"/>
+  <circle cx="146" cy="64" r="8" fill="#05ffa1"/>
+  <text x="600" y="71" text-anchor="middle" class="small" fill="#8be9fd">allyson@villenom: ~/portfolio — zsh</text>
+  <text x="1112" y="71" text-anchor="end" class="tiny" fill="#ff2a6d">SYS.2077</text>
+
+  <!-- HUD corners -->
+  <g stroke="#00f0ff" stroke-width="2.5" fill="none" opacity=".85">
+    <path d="M56 118 V56 h34 M1110 56 h34 v34 M1144 472 v34 h-34 M90 506 H56 v-34"/>
+  </g>
+
+  <text x="96" y="156" class="small" fill="#05ffa1">$ whoami --hologram</text>
+
+  <!-- glitch title -->
+  <g class="flicker">
+    <text class="title glitchA" x="596" y="282" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs" fill="#00f0ff">VILLENOM_DEV</text>
+    <text class="title glitchB" x="604" y="282" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs" fill="#ff2a6d">VILLENOM_DEV</text>
+    <text class="title" x="600" y="282" text-anchor="middle" textLength="980" lengthAdjust="spacingAndGlyphs" fill="url(#neon)" filter="url(#glow)">VILLENOM_DEV</text>
+  </g>
+  <rect x="110" y="302" width="980" height="4" fill="url(#neon)"/>
+  <text x="600" y="352" text-anchor="middle" class="sub" fill="#f4f4ff">ALLYSON <tspan fill="#ff2a6d">//</tspan> ESTUDIANTE DE INFORMÁTICA <tspan fill="#00f0ff">//</tspan> RECIFE — BR</text>
+  <text x="96" y="424" class="small" fill="#a7b0ff">$ ./build --apps --apis --automation <tspan class="cursor" fill="#f9f002">█</tspan></text>
+  <text x="96" y="462" class="tiny" fill="#5f6cff">LAT -8.0476 · LON -34.8770 · NEON://ACTIVE</text>
+
+  <!-- equalizer -->
+  <g fill="#05ffa1">
+    <rect class="eq" x="520" y="428" width="7" height="34"/>
+    <rect class="eq" x="533" y="428" width="7" height="34" style="animation-delay:.15s" fill="#00f0ff"/>
+    <rect class="eq" x="546" y="428" width="7" height="34" style="animation-delay:.3s" fill="#7c4dff"/>
+    <rect class="eq" x="559" y="428" width="7" height="34" style="animation-delay:.45s" fill="#ff2a6d"/>
+    <rect class="eq" x="572" y="428" width="7" height="34" style="animation-delay:.6s" fill="#f9f002"/>
+  </g>
+
+  <!-- online pill -->
+  <g class="mono" font-size="15">
+    <rect x="96" y="96" width="0" height="0" fill="none"/>
+  </g>
+  <g class="mono" font-size="15">
+    <rect x="972" y="116" width="150" height="30" rx="15" fill="none" stroke="#05ffa1"/>
+    <circle class="pulse" cx="994" cy="131" r="5" fill="#05ffa1"/>
+    <text x="1008" y="137" fill="#05ffa1">ONLINE</text>
+  </g>
+
+  <rect width="1200" height="600" fill="url(#scanlines)" opacity=".5" pointer-events="none"/>
+</svg>

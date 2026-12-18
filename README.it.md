@@ -52,9 +52,7 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
-<img src="assets/hands-hologram.svg" alt="ologramma animato di caratteri di due mani che muovono le dita, con AI scritto sui palmi" width="720"/>
-
-<img src="assets/earth-hologram.svg" alt="ologramma animato di caratteri del pianeta Terra in rotazione — ◎ indica Recife" width="720"/>
+<img src="assets/ai-earth-hologram.svg" alt="ologramma di caratteri: AI sopra, due mani da burattinaio con dita storte rivolte in basso e il pianeta Terra in rotazione sotto" width="720"/>
 
 </div>
 

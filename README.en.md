@@ -52,9 +52,7 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
-<img src="assets/hands-hologram.svg" alt="animated character hologram of two hands moving their fingers, with AI written on the palms" width="720"/>
-
-<img src="assets/earth-hologram.svg" alt="animated character hologram of planet Earth rotating — ◎ marks Recife" width="720"/>
+<img src="assets/ai-earth-hologram.svg" alt="character hologram: AI above, two puppet-master hands with crooked fingers pointing down and planet Earth rotating below" width="720"/>
 
 </div>
 

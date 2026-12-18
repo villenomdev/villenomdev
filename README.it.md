@@ -35,7 +35,7 @@ Il mio terminale mescola spesso **sviluppo mobile**, **Python**, **automazione**
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="ologramma di caratteri: AI sopra, un occhio che guarda da sinistra a destra e il pianeta Terra in rotazione sotto" width="720"/>
+<img src="assets/ai-earth-hologram-v2.svg" alt="ologramma di caratteri: AI sopra, un occhio che guarda da sinistra a destra e il pianeta Terra in rotazione sotto" width="720"/>
 
 </div>
 

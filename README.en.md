@@ -35,7 +35,7 @@ My terminal usually mixes **mobile development**, **Python**, **automation**, **
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="character hologram: AI above, an eye looking from left to right and planet Earth rotating below" width="720"/>
+<img src="assets/ai-earth-hologram-v2.svg" alt="character hologram: AI above, an eye looking from left to right and planet Earth rotating below" width="720"/>
 
 </div>
 

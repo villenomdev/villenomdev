@@ -35,7 +35,7 @@ Mia terminalo kutime miksas **poŝtelefonan disvolvadon**, **Python**, **aŭtoma
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="signa hologramo: AI supre, okulo rigardanta de maldekstre dekstren kaj la planedo Tero turniĝanta sube" width="720"/>
+<img src="assets/ai-earth-hologram-v2.svg" alt="signa hologramo: AI supre, okulo rigardanta de maldekstre dekstren kaj la planedo Tero turniĝanta sube" width="720"/>
 
 </div>
 

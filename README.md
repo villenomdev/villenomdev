@@ -35,7 +35,7 @@ Meu terminal costuma misturar **desenvolvimento mobile**, **Python**, **automaç
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="holograma em caracteres: AI acima, um olho olhando da esquerda para a direita e o planeta Terra girando abaixo" width="720"/>
+<img src="assets/ai-earth-hologram-v2.svg" alt="holograma em caracteres: AI acima, um olho olhando da esquerda para a direita e o planeta Terra girando abaixo" width="720"/>
 
 </div>
 

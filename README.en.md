@@ -18,23 +18,6 @@ I'm **Allyson**, an IT student in Recife, Brazil, and a passionate reader. I bui
 
 My terminal usually mixes **mobile development**, **Python**, **automation**, **reverse engineering** and tools for people who read a lot. Beyond code, I speak **English, Spanish, Italian and Esperanto** — and I keep a pile of ebooks always larger than the time available.
 
-```console
-allyson@villenom:~$ neofetch
-```
-
-```text
-        ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄        allyson@villenom
-      ▄█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█▄      ─────────────────────────────
-     █   ▄▄  ▄▄  ▄▄▄  ▄▄  ▄▄  █     OS ........... Recife, PE — Brazil
-     █   ██  ██  ███  ██  ██  █     Role ......... IT student
-     █   ▀▀  ▀▀  ▀▀▀  ▀▀  ▀▀  █     Focus ........ Apps · APIs · Automation
-      ▀█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█▀      Mobile ....... Dart / Flutter
-        ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀        Backend ...... Python / Flask / REST
-                                    Tools ........ PowerShell · Git · Linux
-                                    Reading ...... 4–5 books per month
-                                    Languages .... PT · EN · ES · IT · EO
-```
-
 <div align="center">
 
 ![Dart](https://img.shields.io/badge/Dart-05010d?style=for-the-badge&logo=dart&logoColor=00f0ff)

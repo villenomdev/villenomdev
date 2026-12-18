@@ -18,23 +18,6 @@ Mi estas **Allyson**, studento pri informadiko en Recife, Brazilo, kaj pasia leg
 
 Mia terminalo kutime miksas **poŝtelefonan disvolvadon**, **Python**, **aŭtomatigon**, **inversan inĝenieradon** kaj ilojn por homoj kiuj multe legas. Ekster la kodo, mi parolas **la anglan, la hispanan, la italan kaj Esperanton** — kaj mi tenas stakon da e-libroj ĉiam pli grandan ol la disponebla tempo.
 
-```console
-allyson@villenom:~$ neofetch
-```
-
-```text
-        ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄        allyson@villenom
-      ▄█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█▄      ─────────────────────────────
-     █   ▄▄  ▄▄  ▄▄▄  ▄▄  ▄▄  █     OS ........... Recife, PE — Brazilo
-     █   ██  ██  ███  ██  ██  █     Rolo ......... Studento pri informadiko
-     █   ▀▀  ▀▀  ▀▀▀  ▀▀  ▀▀  █     Fokuso ....... Aplikaĵoj · API · Aŭtomatigo
-      ▀█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█▀      Mobile ....... Dart / Flutter
-        ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀        Backend ...... Python / Flask / REST
-                                    Iloj ......... PowerShell · Git · Linux
-                                    Legado ....... 4–5 libroj monate
-                                    Lingvoj ...... PT · EN · ES · IT · EO
-```
-
 <div align="center">
 
 ![Dart](https://img.shields.io/badge/Dart-05010d?style=for-the-badge&logo=dart&logoColor=00f0ff)

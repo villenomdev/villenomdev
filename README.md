@@ -18,23 +18,6 @@ Sou **Allyson**, estudante de TI em Recife e apaixonado por leitura. Construo ap
 
 Meu terminal costuma misturar **desenvolvimento mobile**, **Python**, **automação**, **engenharia reversa** e ferramentas para quem lê muito. Fora do código, falo **inglês, espanhol, italiano e esperanto** — e mantenho uma pilha de ebooks sempre maior do que o tempo disponível.
 
-```console
-allyson@villenom:~$ neofetch
-```
-
-```text
-        ▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄        allyson@villenom
-      ▄█▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀█▄      ─────────────────────────────
-     █   ▄▄  ▄▄  ▄▄▄  ▄▄  ▄▄  █     OS ........... Recife, PE — Brasil
-     █   ██  ██  ███  ██  ██  █     Papel ........ Estudante de TI
-     █   ▀▀  ▀▀  ▀▀▀  ▀▀  ▀▀  █     Foco ......... Apps · APIs · Automação
-      ▀█▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄█▀      Mobile ....... Dart / Flutter
-        ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀        Backend ...... Python / Flask / REST
-                                    Ferramentas .. PowerShell · Git · Linux
-                                    Leitura ...... 4–5 livros por mês
-                                    Idiomas ...... PT · EN · ES · IT · EO
-```
-
 <div align="center">
 
 ![Dart](https://img.shields.io/badge/Dart-05010d?style=for-the-badge&logo=dart&logoColor=00f0ff)

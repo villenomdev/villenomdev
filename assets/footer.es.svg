@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-label="Fin de la transmisión">
+  <defs>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/><stop offset=".5" stop-color="#7c4dff"/><stop offset="1" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <style>.mono{font-family:'Courier New',Consolas,monospace}.cursor{animation:blink 1s steps(1) infinite}@keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}</style>
+  </defs>
+  <rect width="1200" height="110" fill="#05010d"/>
+  <path d="M40 38 H330 L370 18 L420 58 L465 28 H735 L775 52 L820 22 L865 38 H1160" fill="none" stroke="url(#neon)" stroke-width="3"/>
+  <text x="600" y="88" text-anchor="middle" class="mono" font-size="20" letter-spacing="3" fill="#a7b0ff">FIN DE LA TRANSMISIÓN <tspan fill="#ff2a6d">//</tspan> VILLENOM_DEV <tspan class="cursor" fill="#f9f002">█</tspan></text>
+</svg>

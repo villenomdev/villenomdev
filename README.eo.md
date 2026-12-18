@@ -52,7 +52,7 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="signa hologramo: AI supre, du marionetistaj manoj kun kurbaj fingroj malsupren kaj la planedo Tero turniĝanta sube" width="720"/>
+<img src="assets/ai-earth-hologram.svg" alt="signa hologramo: AI supre, okulo rigardanta de maldekstre dekstren kaj la planedo Tero turniĝanta sube" width="720"/>
 
 </div>
 

@@ -52,7 +52,7 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="holograma em caracteres: AI acima, duas mãos de manipulador de marionete com dedos tortos apontando para baixo e o planeta Terra girando abaixo" width="720"/>
+<img src="assets/ai-earth-hologram.svg" alt="holograma em caracteres: AI acima, um olho olhando da esquerda para a direita e o planeta Terra girando abaixo" width="720"/>
 
 </div>
 

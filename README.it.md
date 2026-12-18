@@ -52,7 +52,7 @@ allyson@villenom:~$ neofetch
 
 <div align="center">
 
-<img src="assets/ai-earth-hologram.svg" alt="ologramma di caratteri: AI sopra, due mani da burattinaio con dita storte rivolte in basso e il pianeta Terra in rotazione sotto" width="720"/>
+<img src="assets/ai-earth-hologram.svg" alt="ologramma di caratteri: AI sopra, un occhio che guarda da sinistra a destra e il pianeta Terra in rotazione sotto" width="720"/>
 
 </div>
 

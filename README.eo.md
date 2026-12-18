@@ -2,7 +2,7 @@
 
 [Português](README.md) · [English](README.en.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Esperanto** · [Interlingua](README.ia.md)
 
-<img src="assets/header.eo.svg" alt="Villenom Dev — biletujo en ciberpunka terminala temo" width="100%"/>
+<img src="assets/header-v2.eo.svg" alt="Villenom Dev — biletujo en ciberpunka terminala temo" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-villenomdev-05010d?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/villenomdev)
 ![Recife](https://img.shields.io/badge/Recife-Pernambuco-05010d?style=for-the-badge&logo=googlemaps&logoColor=ff2a6d)

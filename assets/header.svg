@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Villenom Dev — terminal cyberpunk">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05010d"/>
+      <stop offset=".55" stop-color="#0d0221"/>
+      <stop offset="1" stop-color="#160a2e"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00f0ff"/>
+      <stop offset=".55" stop-color="#7c4dff"/>
+      <stop offset="1" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-opacity=".08"/>
+    </pattern>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .mono{font-family:'Courier New',Consolas,monospace}
+      .title{font-family:'Courier New',Consolas,monospace;font-size:76px;font-weight:700;letter-spacing:4px}
+      .sub{font-family:'Courier New',Consolas,monospace;font-size:25px;letter-spacing:2px}
+      .small{font-family:'Courier New',Consolas,monospace;font-size:19px}
+      .cursor{animation:blink 1s steps(1) infinite}
+      .scan{animation:scan 5s linear infinite}
+      .pulse{animation:pulse 2.4s ease-in-out infinite}
+      @keyframes blink{0%,55%{opacity:1}56%,100%{opacity:0}}
+      @keyframes scan{from{transform:translateY(-90px)}to{transform:translateY(430px)}}
+      @keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+    </style>
+  </defs>
+
+  <rect width="1200" height="380" fill="url(#bg)"/>
+  <rect width="1200" height="380" fill="url(#grid)"/>
+  <circle cx="1040" cy="70" r="150" fill="#ff2a6d" opacity=".10"/>
+  <circle cx="120" cy="330" r="170" fill="#00f0ff" opacity=".09"/>
+  <rect class="scan" x="0" y="0" width="1200" height="54" fill="#00f0ff" opacity=".045"/>
+
+  <!-- horizon grid -->
+  <g stroke="#ff2a6d" stroke-opacity=".34">
+    <path d="M0 380 L430 292 M180 380 L510 292 M390 380 L575 292 M600 380 L640 292 M810 380 L705 292 M1020 380 L770 292 M1200 380 L850 292"/>
+    <path d="M0 350 H1200 M0 326 H1200 M0 308 H1200"/>
+  </g>
+  <circle cx="600" cy="292" r="72" fill="none" stroke="url(#neon)" stroke-width="3" opacity=".55" filter="url(#glow)"/>
+  <path d="M528 292 H672 M540 264 H660 M540 320 H660" stroke="#05010d" stroke-width="7" opacity=".8"/>
+
+  <!-- terminal window -->
+  <rect x="70" y="52" width="1060" height="252" rx="14" fill="#02040a" fill-opacity=".78" stroke="url(#neon)" stroke-width="2.5" filter="url(#glow)"/>
+  <path d="M70 66 a14 14 0 0 1 14-14 h1032 a14 14 0 0 1 14 14 v34 H70 Z" fill="#0a0f24" fill-opacity=".95"/>
+  <circle cx="105" cy="76" r="8" fill="#ff2a6d"/>
+  <circle cx="132" cy="76" r="8" fill="#f9f002"/>
+  <circle cx="159" cy="76" r="8" fill="#05ffa1"/>
+  <text x="600" y="83" text-anchor="middle" class="small" fill="#8be9fd">allyson@villenom: ~/portfolio — zsh</text>
+
+  <text x="112" y="145" class="small" fill="#05ffa1">$ whoami</text>
+  <text x="112" y="218" class="title" fill="url(#neon)" filter="url(#glow)">VILLENOM_DEV</text>
+  <text x="115" y="258" class="sub" fill="#f4f4ff">ALLYSON <tspan fill="#ff2a6d">//</tspan> ESTUDANTE DE TI <tspan fill="#00f0ff">//</tspan> RECIFE — BR</text>
+  <text x="112" y="292" class="small" fill="#a7b0ff">$ ./build --apps --apis --automation <tspan class="cursor" fill="#f9f002">█</tspan></text>
+
+  <g class="mono" font-size="16">
+    <rect x="902" y="124" width="178" height="34" rx="17" fill="none" stroke="#05ffa1"/>
+    <circle class="pulse" cx="928" cy="141" r="6" fill="#05ffa1"/>
+    <text x="944" y="147" fill="#05ffa1">ONLINE</text>
+    <text x="902" y="190" fill="#ff2a6d">SYS.2077</text>
+    <text x="902" y="216" fill="#00f0ff">NEON://ACTIVE</text>
+  </g>
+</svg>

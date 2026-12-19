@@ -2,7 +2,7 @@
 
 [Português](README.md) · [English](README.en.md) · [Italiano](README.it.md) · [Español](README.es.md) · **Esperanto** · [Interlingua](README.ia.md)
 
-<img src="assets/header-v4.eo.svg" alt="Villenom Dev — biletujo en ciberpunka terminala temo" width="100%"/>
+<img src="assets/header-v5.eo.svg" alt="Villenom Dev — biletujo en ciberpunka terminala temo" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-villenomdev-05010d?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/villenomdev)
 ![Recife](https://img.shields.io/badge/Recife-Pernambuco-05010d?style=for-the-badge&logo=googlemaps&logoColor=ff2a6d)
@@ -14,7 +14,7 @@
 allyson@villenom:~$ cat pri-mi.txt
 ```
 
-Mi estas **Allyson**, studento pri informadiko en Recife, Brazilo, kaj pasia leganto. Mi konstruas aplikaĵojn, API-ojn kaj aŭtomatigojn — kutime ekde reala bezono: katalogi la ĉielon, organizi bibliotekon, sinkronigi e-legilon aŭ forigi ripetiĝantan taskon.
+Mi estas **Allyson**, programisto en Recife, Brazilo, kaj pasia leganto. Mi konstruas aplikaĵojn, API-ojn kaj aŭtomatigojn — kutime ekde reala bezono: katalogi la ĉielon, organizi bibliotekon, sinkronigi e-legilon aŭ forigi ripetiĝantan taskon.
 
 Mia terminalo kutime miksas **poŝtelefonan disvolvadon**, **Python**, **aŭtomatigon**, **inversan inĝenieradon** kaj ilojn por homoj kiuj multe legas. Ekster la kodo, mi parolas **la anglan, la hispanan, la italan kaj Esperanton** — kaj mi tenas stakon da e-libroj ĉiam pli grandan ol la disponebla tempo.
 

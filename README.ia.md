@@ -2,7 +2,7 @@
 
 [Português](README.md) · [English](README.en.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Esperanto](README.eo.md) · **Interlingua**
 
-<img src="assets/header-v4.ia.svg" alt="Villenom Dev — portfolio in thema cyberpunk e terminal" width="100%"/>
+<img src="assets/header-v5.ia.svg" alt="Villenom Dev — portfolio in thema cyberpunk e terminal" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-villenomdev-05010d?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/villenomdev)
 ![Recife](https://img.shields.io/badge/Recife-Pernambuco-05010d?style=for-the-badge&logo=googlemaps&logoColor=ff2a6d)
@@ -14,7 +14,7 @@
 allyson@villenom:~$ cat super-me.txt
 ```
 
-Io es **Allyson**, studente de informatica in Recife, Brasil, e passionato per le lectura. Io construe applicationes, APIs e automatisationes — generalmente a partir de un necessitate real: catalogar le celo, organisar un bibliotheca, synchronisar un lector electronic o remover un labor repetitive del cammino.
+Io es **Allyson**, programmator in Recife, Brasil, e passionato per le lectura. Io construe applicationes, APIs e automatisationes — generalmente a partir de un necessitate real: catalogar le celo, organisar un bibliotheca, synchronisar un lector electronic o remover un labor repetitive del cammino.
 
 Mi terminal usualmente misce **disveloppamento mobile**, **Python**, **automatisation**, **ingenieria inverse** e instrumentos pro personas qui lege multo. Foras del codice, io parla **anglese, espaniol, italiano e esperanto** — e io mantene un pila de libros electronic sempre plus grande que le tempore disponibile.
 

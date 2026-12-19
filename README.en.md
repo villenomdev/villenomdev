@@ -2,7 +2,7 @@
 
 [Português](README.md) · **English** · [Italiano](README.it.md) · [Español](README.es.md) · [Esperanto](README.eo.md) · [Interlingua](README.ia.md)
 
-<img src="assets/header-v4.en.svg" alt="Villenom Dev — cyberpunk terminal portfolio" width="100%"/>
+<img src="assets/header-v5.en.svg" alt="Villenom Dev — cyberpunk terminal portfolio" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-villenomdev-05010d?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/villenomdev)
 ![Recife](https://img.shields.io/badge/Recife-Pernambuco-05010d?style=for-the-badge&logo=googlemaps&logoColor=ff2a6d)
@@ -14,7 +14,7 @@
 allyson@villenom:~$ cat about.txt
 ```
 
-I'm **Allyson**, an IT student in Recife, Brazil, and a passionate reader. I build apps, APIs and automations — usually starting from a real need: cataloguing the sky, organising a library, syncing an e-reader or removing a repetitive task from the way.
+I'm **Allyson**, a programmer in Recife, Brazil, and a passionate reader. I build apps, APIs and automations — usually starting from a real need: cataloguing the sky, organising a library, syncing an e-reader or removing a repetitive task from the way.
 
 My terminal usually mixes **mobile development**, **Python**, **automation**, **reverse engineering** and tools for people who read a lot. Beyond code, I speak **English, Spanish, Italian and Esperanto** — and I keep a pile of ebooks always larger than the time available.
 

@@ -2,7 +2,7 @@
 
 **Português** · [English](README.en.md) · [Italiano](README.it.md) · [Español](README.es.md) · [Esperanto](README.eo.md) · [Interlingua](README.ia.md)
 
-<img src="assets/header-v4.svg" alt="Villenom Dev — portfólio em tema cyberpunk e terminal" width="100%"/>
+<img src="assets/header-v5.svg" alt="Villenom Dev — portfólio em tema cyberpunk e terminal" width="100%"/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-villenomdev-05010d?style=for-the-badge&logo=github&logoColor=00f0ff)](https://github.com/villenomdev)
 ![Recife](https://img.shields.io/badge/Recife-Pernambuco-05010d?style=for-the-badge&logo=googlemaps&logoColor=ff2a6d)
@@ -14,7 +14,7 @@
 allyson@villenom:~$ cat sobre.txt
 ```
 
-Sou **Allyson**, estudante de TI em Recife e apaixonado por leitura. Construo aplicativos, APIs e automações — geralmente a partir de uma necessidade real: catalogar o céu, organizar uma biblioteca, sincronizar um e-reader ou tirar uma tarefa repetitiva do caminho.
+Sou **Allyson**, programador em Recife e apaixonado por leitura. Construo aplicativos, APIs e automações — geralmente a partir de uma necessidade real: catalogar o céu, organizar uma biblioteca, sincronizar um e-reader ou tirar uma tarefa repetitiva do caminho.
 
 Meu terminal costuma misturar **desenvolvimento mobile**, **Python**, **automação**, **engenharia reversa** e ferramentas para quem lê muito. Fora do código, falo **inglês, espanhol, italiano e esperanto** — e mantenho uma pilha de ebooks sempre maior do que o tempo disponível.
 
